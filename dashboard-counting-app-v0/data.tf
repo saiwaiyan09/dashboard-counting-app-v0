@@ -11,5 +11,5 @@ data "aws_ami" "ubuntu" {
     values = ["hvm"]
   }
 
-  owners = ["099720109477"] # Canonical (Ubuntu ရဲ့ တရားဝင် owner ID)
+  owners = ["099720109477"] # Canonical (Ubuntu official owner ID)
 }
